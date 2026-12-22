@@ -31,6 +31,7 @@ for col, chosen in [("service", service), ("departure_station", dep), ("arrival_
         df = df[df[col].isin(chosen)]
 st.title("SNCF rail performance, 2015 to 2018")
 st.caption("For operations managers: where and when are trains late or cancelled? Data ends November 2018.")
+st.markdown("**Student Name:** Moses Kitiku Kioko  \n**Reg Number:** C004/600380/2025  \n**Course:** Data Visualization")
 if df.empty:
     st.warning("No routes match these filters. Remove a station or widen the years.")
     st.stop()
